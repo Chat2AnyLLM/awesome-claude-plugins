@@ -4385,6 +4385,7 @@ Metadata catalog for Claude plugin marketplaces. This repo does **not** clone or
 | [transcendr/slopware-skills](https://github.com/transcendr/slopware-skills) | 7 | `main` | `.claude-plugin` | ✅ ok |  |
 | [Transgenia/MCP-Odoo-Tools-CE-EE-and-online](https://github.com/Transgenia/MCP-Odoo-Tools-CE-EE-and-online) | 1 | `main` | `.claude-plugin` | ✅ ok |  |
 | [transon-org/transon-authoring-skill](https://github.com/transon-org/transon-authoring-skill) | 1 | `main` | `.claude-plugin` | ✅ ok |  |
+| [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) | 1 | `main` | `.claude-plugin` | ✅ ok |  |
 | [trelio-ru/agent-workspaces](https://github.com/trelio-ru/agent-workspaces) | 1 | `main` | `.claude-plugin` | ✅ ok |  |
 | [trevhud/rote](https://github.com/trevhud/rote) | 1 | `main` | `.claude-plugin` | ✅ ok |  |
 | [trevor-ryan-burkholder/adventure-claude](https://github.com/trevor-ryan-burkholder/adventure-claude) | 1 | `master` | `.claude-plugin` | ✅ ok |  |
