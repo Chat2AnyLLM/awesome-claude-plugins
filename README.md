@@ -1,5 +1,6 @@
 # Awesome Claude Plugins
 
+- [tokenomics](https://github.com/z99wE/tokenomics-plugin) - Gamification and token-budget tracking plugin for AI agent CLIs (Hermes, Antigravity, Claude Code): streaks, achievements, cost dashboards.
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 Metadata catalog for Claude plugin marketplaces. This repo does **not** clone or mirror upstream content; it tracks marketplace repos from [awesome-repo-configs](https://github.com/Chat2AnyLLM/awesome-repo-configs) and counts entries in each `marketplace.json` via GitHub API.
